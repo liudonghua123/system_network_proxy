@@ -30,8 +30,8 @@ flutter:
   plugin:
     platforms:
       windows:
-        dartPluginClass: SystemNetworkProxyWindows
-        pluginClass: none
+        dartPluginClass: SystemNetworkProxyWindowsPlugin
+        pluginClass: SystemNetworkProxyWindowsPlugin
   # To add assets to your plugin package, add an assets section, like this:
   # assets:
   #   - images/a_dot_burr.jpeg
